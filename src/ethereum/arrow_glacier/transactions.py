@@ -14,7 +14,7 @@ from ..base_types import (
     Uint,
     slotted_freezable,
 )
-from ..crypto.hash import Hash32, keccak256
+from ..crypto.hash import Hash32
 from ..exceptions import InvalidBlock
 
 Address = Bytes20
@@ -27,7 +27,6 @@ TX_CREATE_COST = 32000
 TX_ACCESS_LIST_ADDRESS_COST = 2400
 TX_ACCESS_LIST_STORAGE_KEY_COST = 1900
 
-Address = Bytes20
 
 @slotted_freezable
 @dataclass
